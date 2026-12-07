@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#menu{
+    width: 10%;
+    height: 100vh;
+    background-color: green;
+
+    
+}
+#container{
+    width: 90%;
+    height: 100vh;
+
+}
+#menu ul{
+    list-style: none;    
+}
+#menu ul, li a{
+text-decoration: none;
+}
+iframe{
+    width: 100%;
+    height: 100%;
+}
