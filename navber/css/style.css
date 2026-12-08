@@ -1,72 +1,121 @@
-*{
+
+/* Universal Selector */
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-#header{
-    width: 100%;
-    height: auto;
-    background-color: green;
-}
-#content{
-    width: 100%;
-    height: 100svh;
-    background-color: red;
-}
+/* =========================
+   HEADER SECTION
+========================= */
 
-#footer{
+#header {
     width: 100%;
     height: 10vh;
     background-color: green;
 }
 
-#logo{
-    flex-shrink: 0;
+/* Navigation Bar */
+nav {
+    width: 100%;
+    height: 100%;
 
+    /* Flexbox Layout */
+    display: flex;
+
+    /* Vertically align logo and menu */
+    align-items: center;
+
+    /* Space from left and right */
+    padding: 0 20px;
 }
 
-#logo img{
+/* =========================
+   LOGO SECTION
+========================= */
+
+#logo {
+    flex-shrink: 0;
+}
+
+#logo img {
     width: 50px;
     height: 50px;
-    border-radius: 50px;
+
+    /* Make image circular */
+    border-radius: 50%;
+
     display: block;
-
 }
 
-#nav{
-    width: 100%;
-    height: 100vh;
-    display: flex;
-    padding: 0 10;
-    text-align: center;
+/* =========================
+   MENU SECTION
+========================= */
 
+#menu {
+    /* Push menu to the right */
+    margin-left: auto;
 }
 
-#menu{
-margin-left: auto;
-
-}
-#menu ul{
+#menu ul {
+    /* Remove bullet points */
     list-style: none;
+
+    /* Display menu items horizontally */
     display: flex;
-    gap: 20;
 
+    /* Space between menu items */
+    gap: 20px;
+
+    /* Vertically align menu items */
+    align-items: center;
 }
 
-#menu ul li{
+#menu ul li {
     list-style: none;
-    
 }
-#menu ul,li a{
+
+/* Navigation Links */
+#menu ul li a {
     text-decoration: none;
-    transition: 0.3s;
-    padding: auto;
+    color: white;
 
+    /* Smooth hover animation */
+    transition: 0.3s;
+
+    /* Add spacing inside links */
+    padding: 8px 12px;
 }
-#menu li a:hover{
+
+/* Hover Effect */
+#menu ul li a:hover {
     background-color: white;
     color: blue;
-    padding: 0 10;
-    border-radius: 5px;
+    border-radius: 10px;
+}
+
+/* =========================
+   CONTENT SECTION
+========================= */
+
+#content {
+    width: 100%;
+    height: 100vh;
+    background-color: red;
+}
+
+/* =========================
+   FOOTER SECTION
+========================= */
+
+#footer {
+    width: 100%;
+    height: 10vh;
+    background-color: green;
+}
+#iframe{
+    width: 100%;
+    height: 100vh;
+    
 }
