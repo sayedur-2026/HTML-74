@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let n1= Number(prompt("Enput Number"));
+        let n2= Number(prompt("Enput Number"));
+        let n3= Number(prompt("Enput Number"));
+        let n4= Number(prompt("Enput Number"));
+        let n5= Number(prompt("Enput Number"));
+
+        let   Maxnumber=0;
+
+        if(n1>n2 && n1>n3 && n1>n4&& n1>n5){
+            Maxnumber=n1
+
+        }
+        else if(n2>n1 && n2>n3 && n2>n4 &&n2>n5){
+
+            Maxnumber=n2
+        }
+         else if(n3>n1 && n3>n2 && n3>n4 && n3>n5){
+             Maxnumber=n3
+
+         }
+         else if( n4>n1&& n4>n2&& n4>n3&& n4>n5){
+             Maxnumber=n4
+         }   
+        
+       else{
+        Maxnumber=n5
+       }
+
+        document.write("Max number is"+Maxnumber);
+    </script>
+</body>
+</html>
