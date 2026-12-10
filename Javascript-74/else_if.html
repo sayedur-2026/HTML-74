@@ -8,33 +8,25 @@
 </head>
 
 <body>
+    <span id="result"></span>
 
     <script>
-        let userInput= prompt("provide your age")
+        let userInput = prompt ("Enter number to check Negative or positive");
+         if (userInput== 0|| userInput==-0){
+            // document.write("it is zero");
+            document.getElementById("result").innerHTML="it is zero";
 
-        if (userInput  <= 17 ){
-            document.write("you are elegible not for vot");
+         }
+         else if(userInput>0){
+            //  document.write("it is positive number");
+             document.getElementById("result").innerHTML="it is positive number";
 
-        } 
-        else if (userInput >= 18){
-            document.write("you are elegible for vot")
+         }
+       else if (userInput< 0){
+        // document.write("it is positive number");
+             document.getElementById("result").innerHTML="it is negative  number";
 
-        }
-       
-        else if (userInput < 0){
-            document.write("not exceptable")
-
-        }
-        else if("userInput > 100"){
-             document.write("invalid")
-
-        }
-
-
-
-
-
-
+       }
 
 
 
