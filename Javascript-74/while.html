@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let guessNumber = parseInt(Math.radnom() * 10);
+        console.lot(guessNumber);
+
+       
+        let chance = 1;
+        let flag = true;
+
+        while (chance <= 3) {
+            let userInput = Number(prompt("Enter ur guess number"));
+
+            if (guessNumber == userInput){
+                document.write("Congrartulation, You win");
+                flag = false;
+                break;
+
+            }
+
+            chance++;
+
+        }
+
+        if(flag){
+            document.write("sorry better luck next time <br>");
+            document.write("the guess no was " + guessNumber);
+        }
+
+    </script>
+</body>
+
+</html>
